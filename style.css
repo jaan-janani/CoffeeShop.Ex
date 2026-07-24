@@ -1,0 +1,130 @@
+:root {
+  --ink: #2b2320;
+  --cream: #f6ede1;
+  --rust: #a6512b;
+  --olive: #5c6b4f;
+  --line: #d8c8b4;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Georgia', 'Times New Roman', serif;
+  background: var(--cream);
+  color: var(--ink);
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 48px;
+  border-bottom: 1px solid var(--line);
+}
+.logo {
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+.nav-link {
+  color: var(--ink);
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  margin-left: 28px;
+  font-size: 0.95rem;
+  font-family: Arial, sans-serif;
+  letter-spacing: 0.5px;
+  padding: 0;
+}
+.nav-link:hover { color: var(--rust); }
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 48px;
+  gap: 40px;
+}
+.hero h1 {
+  font-size: 3rem;
+  line-height: 1.15;
+  margin: 0 0 20px;
+}
+.hero p {
+  font-family: Arial, sans-serif;
+  font-size: 1.05rem;
+  color: #4a4038;
+  max-width: 420px;
+}
+.hero-mark {
+  font-size: 12rem;
+  color: var(--rust);
+  line-height: 1;
+  font-family: Georgia, serif;
+  opacity: 0.9;
+}
+.btn {
+  display: inline-block;
+  margin-top: 24px;
+  background: var(--rust);
+  color: white;
+  padding: 12px 28px;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 3px;
+  letter-spacing: 0.5px;
+}
+.btn:hover { background: #8a4021; }
+
+section.menu {
+  padding: 60px 48px;
+  border-top: 1px solid var(--line);
+}
+section.menu h2 {
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+}
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+.item {
+  border-left: 3px solid var(--olive);
+  padding-left: 16px;
+}
+.item h3 {
+  margin: 0 0 6px;
+  font-size: 1.15rem;
+}
+.item p {
+  font-family: Arial, sans-serif;
+  font-size: 0.9rem;
+  color: #55483c;
+  margin: 0 0 8px;
+}
+.price {
+  font-family: Arial, sans-serif;
+  color: var(--rust);
+  font-weight: bold;
+}
+
+footer {
+  padding: 30px 48px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  font-family: Arial, sans-serif;
+  font-size: 0.85rem;
+  color: #6b5d4f;
+}
+
+@media (max-width: 700px) {
+  .hero { flex-direction: column; text-align: center; padding: 50px 24px; }
+  .hero-mark { font-size: 6rem; }
+  .menu-grid { grid-template-columns: 1fr; }
+  header, footer { padding: 20px 24px; flex-direction: column; gap: 10px; }
+}
